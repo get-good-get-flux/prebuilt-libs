@@ -1,11 +1,11 @@
 {
 	"game": "1.2.0",
-	"version": "1.20b1",
-	"required_pc": "1.6",
-	"required_phone": "1.6",
+	"version": "1.20b2",
+	"required_pc": "1.6.1",
+	"required_phone": "1.6.1",
 	"restricted": true,
 	"restricted_pc": true,
 	"restricted_phone": false,
 	"url": "https://gitlab.com/xyesss1337/nept/-/raw/main/nept.so",
-	"sha256": "d29ac45bcfad4bd221611a0e993c8c7aa7bf65839d71c78662b01be307dae45a"
+	"sha256": "8c4010d50186bc48bd12a352282713adab9f73c82c004bfc117065f966881578"
 }
